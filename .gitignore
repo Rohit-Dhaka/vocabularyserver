@@ -1,0 +1,40 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+
+# environment variables
+.env.development.local
+.env.test.local
+.env.production.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# editor / IDE
+.idea/
+
+# cache
+.cache/
+.eslintcache
+
+# coverage
+coverage/
+
+# temp files
+*.tmp
+*.temp
+
+# lock files (optional – use carefully)
+# package-lock.json
+# yarn.lock
+config.bat
